@@ -6,7 +6,7 @@
   <atom:link href="https://hufusah.github.io/my-podcast/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Episodios sobre ciencia e historia de los inventos, en español y en inglés. Episodes on science and the history of inventions, in Spanish and English.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 14 Dec 2026 08:04:26 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 20:56:02 +0000</lastBuildDate>
   <itunes:author>My Podcast</itunes:author>
   <itunes:summary>Episodes on science and the history of inventions, in Spanish and English.</itunes:summary>
   <itunes:image href="https://hufusah.github.io/my-podcast/art/show.jpg"/>
@@ -15,12 +15,36 @@
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Humanoid robots, part two</title>
+    <description>The research that could unlock them. Español e inglés · Spanish and English.</description>
+    <itunes:summary>The research that could unlock them. Español e inglés · Spanish and English.</itunes:summary>
+    <enclosure url="https://hufusah.github.io/my-podcast/audio/humanoid-robots-research.mp3" length="9086956" type="audio/mpeg"/>
+    <guid isPermaLink="false">my-podcast-humanoid-robots-research</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>1291</itunes:duration>
+    <itunes:image href="https://hufusah.github.io/my-podcast/art/humanoid-robots-research.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Humanoid robots, part one</title>
+    <description>How they learned to walk, and where they are stuck today. Español e inglés · Spanish and English.</description>
+    <itunes:summary>How they learned to walk, and where they are stuck today. Español e inglés · Spanish and English.</itunes:summary>
+    <enclosure url="https://hufusah.github.io/my-podcast/audio/humanoid-robots-now.mp3" length="9208900" type="audio/mpeg"/>
+    <guid isPermaLink="false">my-podcast-humanoid-robots-now</guid>
+    <pubDate>Tue, 15 Dec 2026 11:59:00 +0000</pubDate>
+    <itunes:duration>1309</itunes:duration>
+    <itunes:image href="https://hufusah.github.io/my-podcast/art/humanoid-robots-now.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Humanoid robots</title>
     <description>Why a mechanical person is so hard to build. Español e inglés · Spanish and English.</description>
     <itunes:summary>Why a mechanical person is so hard to build. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/humanoid-robots.mp3" length="7446854" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-humanoid-robots</guid>
-    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <pubDate>Sun, 13 Dec 2026 11:58:00 +0000</pubDate>
     <itunes:duration>1059</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/humanoid-robots.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -32,7 +56,7 @@
     <itunes:summary>What we can really change in the body. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/human-bioengineering.mp3" length="8035587" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-human-bioengineering</guid>
-    <pubDate>Sun, 13 Dec 2026 11:59:00 +0000</pubDate>
+    <pubDate>Sun, 13 Dec 2026 11:57:00 +0000</pubDate>
     <itunes:duration>1140</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/human-bioengineering.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -44,7 +68,7 @@
     <itunes:summary>The long search for a fairer economy. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/socialism.mp3" length="8117563" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-socialism</guid>
-    <pubDate>Sun, 13 Dec 2026 11:58:00 +0000</pubDate>
+    <pubDate>Sun, 13 Dec 2026 11:56:00 +0000</pubDate>
     <itunes:duration>1153</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/socialism.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -56,7 +80,7 @@
     <itunes:summary>How markets and profit shaped the modern world. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/capitalism.mp3" length="7671572" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-capitalism</guid>
-    <pubDate>Sun, 13 Dec 2026 11:57:00 +0000</pubDate>
+    <pubDate>Sun, 13 Dec 2026 11:55:00 +0000</pubDate>
     <itunes:duration>1091</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/capitalism.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -68,7 +92,7 @@
     <itunes:summary>How a curved piece of glass bends light. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/lenses.mp3" length="9327393" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-lenses</guid>
-    <pubDate>Sun, 13 Dec 2026 11:56:00 +0000</pubDate>
+    <pubDate>Sun, 13 Dec 2026 11:54:00 +0000</pubDate>
     <itunes:duration>1326</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/lenses.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -80,7 +104,7 @@
     <itunes:summary>How we learned to join metal. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/welding.mp3" length="7573941" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-welding</guid>
-    <pubDate>Thu, 10 Dec 2026 11:55:00 +0000</pubDate>
+    <pubDate>Thu, 10 Dec 2026 11:53:00 +0000</pubDate>
     <itunes:duration>1078</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/welding.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -92,7 +116,7 @@
     <itunes:summary>Why iron wants to go home. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/rusting.mp3" length="7350836" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-rusting</guid>
-    <pubDate>Thu, 10 Dec 2026 11:54:00 +0000</pubDate>
+    <pubDate>Thu, 10 Dec 2026 11:52:00 +0000</pubDate>
     <itunes:duration>1043</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/rusting.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -104,7 +128,7 @@
     <itunes:summary>How to add up the world. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/superposition.mp3" length="6605415" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-superposition</guid>
-    <pubDate>Thu, 10 Dec 2026 11:53:00 +0000</pubDate>
+    <pubDate>Thu, 10 Dec 2026 11:51:00 +0000</pubDate>
     <itunes:duration>933</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/superposition.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -116,7 +140,7 @@
     <itunes:summary>The stone that opened the oceans. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/compass.mp3" length="5397441" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-compass</guid>
-    <pubDate>Tue, 08 Dec 2026 11:52:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 11:50:00 +0000</pubDate>
     <itunes:duration>762</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/compass.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -128,7 +152,7 @@
     <itunes:summary>From Roman harbours to skyscrapers. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/concrete.mp3" length="5704806" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-concrete</guid>
-    <pubDate>Tue, 08 Dec 2026 11:51:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 11:49:00 +0000</pubDate>
     <itunes:duration>811</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/concrete.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -140,7 +164,7 @@
     <itunes:summary>Why some infinities are bigger than others. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/infinity.mp3" length="5781205" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-infinity</guid>
-    <pubDate>Tue, 08 Dec 2026 11:50:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 11:48:00 +0000</pubDate>
     <itunes:duration>818</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/infinity.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -152,7 +176,7 @@
     <itunes:summary>The cloth merchant who found invisible life. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/microscope.mp3" length="5512814" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-microscope</guid>
-    <pubDate>Tue, 08 Dec 2026 11:49:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 11:47:00 +0000</pubDate>
     <itunes:duration>780</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/microscope.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -164,7 +188,7 @@
     <itunes:summary>How to draw a round world on flat paper. Español e inglés · Spanish and English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/maps.mp3" length="5685862" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-maps</guid>
-    <pubDate>Tue, 08 Dec 2026 11:48:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 11:46:00 +0000</pubDate>
     <itunes:duration>803</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/maps.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -176,7 +200,7 @@
     <itunes:summary>A machine with two dials, and why it matters. English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/riemann-made-simple.mp3" length="6797647" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-riemann-made-simple</guid>
-    <pubDate>Tue, 08 Dec 2026 11:47:00 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 11:45:00 +0000</pubDate>
     <itunes:duration>961</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/riemann-made-simple.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -188,7 +212,7 @@
     <itunes:summary>The hidden music of the prime numbers. English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/riemann-hypothesis.mp3" length="6044603" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-riemann-hypothesis</guid>
-    <pubDate>Sat, 05 Dec 2026 11:46:00 +0000</pubDate>
+    <pubDate>Sat, 05 Dec 2026 11:44:00 +0000</pubDate>
     <itunes:duration>854</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/riemann-hypothesis.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -200,7 +224,7 @@
     <itunes:summary>Why checking is easy and finding is hard. English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/p-versus-np.mp3" length="1894197" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-p-versus-np</guid>
-    <pubDate>Sat, 05 Dec 2026 11:45:00 +0000</pubDate>
+    <pubDate>Sat, 05 Dec 2026 11:43:00 +0000</pubDate>
     <itunes:duration>262</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/p-versus-np.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -212,7 +236,7 @@
     <itunes:summary>From Caesar's code to locks made of light. English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/quantum-encryption.mp3" length="6866100" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-quantum-encryption</guid>
-    <pubDate>Sat, 05 Dec 2026 11:44:00 +0000</pubDate>
+    <pubDate>Sat, 05 Dec 2026 11:42:00 +0000</pubDate>
     <itunes:duration>975</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/quantum-encryption.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -224,7 +248,7 @@
     <itunes:summary>How gear and arguments shaped the sport. English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/rock-climbing.mp3" length="7084094" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-rock-climbing</guid>
-    <pubDate>Sat, 14 Nov 2026 11:43:00 +0000</pubDate>
+    <pubDate>Sat, 14 Nov 2026 11:41:00 +0000</pubDate>
     <itunes:duration>1005</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/rock-climbing.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
@@ -236,7 +260,7 @@
     <itunes:summary>From soldiers' Latin to 600 million voices. English.</itunes:summary>
     <enclosure url="https://hufusah.github.io/my-podcast/audio/evolution-of-spanish.mp3" length="7953947" type="audio/mpeg"/>
     <guid isPermaLink="false">my-podcast-evolution-of-spanish</guid>
-    <pubDate>Sat, 14 Nov 2026 11:42:00 +0000</pubDate>
+    <pubDate>Sat, 14 Nov 2026 11:40:00 +0000</pubDate>
     <itunes:duration>1132</itunes:duration>
     <itunes:image href="https://hufusah.github.io/my-podcast/art/evolution-of-spanish.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>

@@ -1,5 +1,21 @@
 [
 {
+"id": "humanoid-robots-research",
+"title": "Humanoid robots, part two",
+"about": "The research that could unlock them",
+"language": "Spanish + English",
+"color": "#3d2752",
+"added": "2026-12-15"
+},
+{
+"id": "humanoid-robots-now",
+"title": "Humanoid robots, part one",
+"about": "How they learned to walk, and where they are stuck today",
+"language": "Spanish + English",
+"color": "#1d4b57",
+"added": "2026-12-15"
+},
+{
 "id": "humanoid-robots",
 "title": "Humanoid robots",
 "about": "Why a mechanical person is so hard to build",
