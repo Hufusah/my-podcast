@@ -1,5 +1,37 @@
 [
 {
+"id": "history-of-finland",
+"title": "The history of Finland",
+"about": "From the ice age to NATO",
+"language": "Spanish + English",
+"color": "#16325c",
+"added": "2026-12-16"
+},
+{
+"id": "peru-chimu-inca",
+"title": "Ancient Peru, part three: Chimú and the Incas",
+"about": "Chan Chan, the Inca Empire and its fall",
+"language": "Spanish + English",
+"color": "#1f4f3e",
+"added": "2026-12-16"
+},
+{
+"id": "peru-nazca-moche-wari",
+"title": "Ancient Peru, part two: Nazca, Moche, Tiwanaku and Wari",
+"about": "Desert lines, gold lords and the first Andean empires",
+"language": "Spanish + English",
+"color": "#8a5a2b",
+"added": "2026-12-16"
+},
+{
+"id": "peru-first-civilizations",
+"title": "Ancient Peru, part one: Caral, Chavín and Paracas",
+"about": "The oldest city in the Americas and the cultures that followed",
+"language": "Spanish + English",
+"color": "#7a3b1c",
+"added": "2026-12-16"
+},
+{
 "id": "humanoid-robots-research",
 "title": "Humanoid robots, part two",
 "about": "The research that could unlock them",
