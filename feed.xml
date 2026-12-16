@@ -6,7 +6,7 @@
   <atom:link href="https://hufusah.github.io/my-podcast/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Episodios sobre ciencia e historia de los inventos, en español y en inglés. Episodes on science and the history of inventions, in Spanish and English.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 16 Dec 2026 20:38:21 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 20:52:40 +0000</lastBuildDate>
   <itunes:author>My Podcast</itunes:author>
   <itunes:summary>Episodes on science and the history of inventions, in Spanish and English.</itunes:summary>
   <itunes:image href="https://hufusah.github.io/my-podcast/art/show.jpg"/>
@@ -14,6 +14,54 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
+  <item>
+    <title>The history of Finland</title>
+    <description>From the ice age to NATO. Español e inglés · Spanish and English.</description>
+    <itunes:summary>From the ice age to NATO. Español e inglés · Spanish and English.</itunes:summary>
+    <enclosure url="https://hufusah.github.io/my-podcast/audio/history-of-finland.mp3" length="8415412" type="audio/mpeg"/>
+    <guid isPermaLink="false">my-podcast-history-of-finland</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>1197</itunes:duration>
+    <itunes:image href="https://hufusah.github.io/my-podcast/art/history-of-finland.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Ancient Peru, part three: Chimú and the Incas</title>
+    <description>Chan Chan, the Inca Empire and its fall. Español e inglés · Spanish and English.</description>
+    <itunes:summary>Chan Chan, the Inca Empire and its fall. Español e inglés · Spanish and English.</itunes:summary>
+    <enclosure url="https://hufusah.github.io/my-podcast/audio/peru-chimu-inca.mp3" length="6715526" type="audio/mpeg"/>
+    <guid isPermaLink="false">my-podcast-peru-chimu-inca</guid>
+    <pubDate>Wed, 16 Dec 2026 11:59:00 +0000</pubDate>
+    <itunes:duration>953</itunes:duration>
+    <itunes:image href="https://hufusah.github.io/my-podcast/art/peru-chimu-inca.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Ancient Peru, part two: Nazca, Moche, Tiwanaku and Wari</title>
+    <description>Desert lines, gold lords and the first Andean empires. Español e inglés · Spanish and English.</description>
+    <itunes:summary>Desert lines, gold lords and the first Andean empires. Español e inglés · Spanish and English.</itunes:summary>
+    <enclosure url="https://hufusah.github.io/my-podcast/audio/peru-nazca-moche-wari.mp3" length="6346343" type="audio/mpeg"/>
+    <guid isPermaLink="false">my-podcast-peru-nazca-moche-wari</guid>
+    <pubDate>Wed, 16 Dec 2026 11:58:00 +0000</pubDate>
+    <itunes:duration>898</itunes:duration>
+    <itunes:image href="https://hufusah.github.io/my-podcast/art/peru-nazca-moche-wari.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Ancient Peru, part one: Caral, Chavín and Paracas</title>
+    <description>The oldest city in the Americas and the cultures that followed. Español e inglés · Spanish and English.</description>
+    <itunes:summary>The oldest city in the Americas and the cultures that followed. Español e inglés · Spanish and English.</itunes:summary>
+    <enclosure url="https://hufusah.github.io/my-podcast/audio/peru-first-civilizations.mp3" length="6501662" type="audio/mpeg"/>
+    <guid isPermaLink="false">my-podcast-peru-first-civilizations</guid>
+    <pubDate>Wed, 16 Dec 2026 11:57:00 +0000</pubDate>
+    <itunes:duration>925</itunes:duration>
+    <itunes:image href="https://hufusah.github.io/my-podcast/art/peru-first-civilizations.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Humanoid robots, part two</title>
     <description>The research that could unlock them. Español e inglés · Spanish and English.</description>
