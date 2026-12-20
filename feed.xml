@@ -6,7 +6,7 @@
   <atom:link href="https://hufusah.github.io/my-podcast/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Episodios sobre ciencia e historia de los inventos, en español y en inglés. Episodes on science and the history of inventions, in Spanish and English.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 20 Dec 2026 20:27:07 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 20:36:42 +0000</lastBuildDate>
   <itunes:author>My Podcast</itunes:author>
   <itunes:summary>Episodes on science and the history of inventions, in Spanish and English.</itunes:summary>
   <itunes:image href="https://hufusah.github.io/my-podcast/art/show.jpg"/>
@@ -14,6 +14,30 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
+  <item>
+    <title>Stopping aging and upgrading humans</title>
+    <description>Rejuvenating cells, gene upgrades and smarter brains: what is real and what is a dream. Español e inglés · Spanish and English.</description>
+    <itunes:summary>Rejuvenating cells, gene upgrades and smarter brains: what is real and what is a dream. Español e inglés · Spanish and English.</itunes:summary>
+    <enclosure url="https://hufusah.github.io/my-podcast/audio/stopping-aging.mp3" length="8024283" type="audio/mpeg"/>
+    <guid isPermaLink="false">my-podcast-stopping-aging</guid>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>1140</itunes:duration>
+    <itunes:image href="https://hufusah.github.io/my-podcast/art/stopping-aging.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>The DNA double helix</title>
+    <description>Pus, peas, Photo 51 and the race for the secret of life. Español e inglés · Spanish and English.</description>
+    <itunes:summary>Pus, peas, Photo 51 and the race for the secret of life. Español e inglés · Spanish and English.</itunes:summary>
+    <enclosure url="https://hufusah.github.io/my-podcast/audio/dna-double-helix.mp3" length="7652538" type="audio/mpeg"/>
+    <guid isPermaLink="false">my-podcast-dna-double-helix</guid>
+    <pubDate>Sun, 20 Dec 2026 11:59:00 +0000</pubDate>
+    <itunes:duration>1086</itunes:duration>
+    <itunes:image href="https://hufusah.github.io/my-podcast/art/dna-double-helix.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>The jet engine</title>
     <description>From Hero's spinning toy to flying around the world. Español e inglés · Spanish and English.</description>
