@@ -1,5 +1,53 @@
 [
 {
+"id": "stopping-aging",
+"title": "Stopping aging and upgrading humans",
+"about": "Rejuvenating cells, gene upgrades and smarter brains: what is real and what is a dream",
+"language": "Spanish + English",
+"color": "#3e2a5c",
+"added": "2026-12-20"
+},
+{
+"id": "dna-double-helix",
+"title": "The DNA double helix",
+"about": "Pus, peas, Photo 51 and the race for the secret of life",
+"language": "Spanish + English",
+"color": "#0f4a45",
+"added": "2026-12-20"
+},
+{
+"id": "jet-engine",
+"title": "The jet engine",
+"about": "From Hero's spinning toy to flying around the world",
+"language": "Spanish + English",
+"color": "#16405a",
+"added": "2026-12-20"
+},
+{
+"id": "universe",
+"title": "The universe, as far as we know it",
+"about": "How we measured its size and age, and what we still don't know",
+"language": "Spanish + English",
+"color": "#120f2e",
+"added": "2026-12-20"
+},
+{
+"id": "anthropic",
+"title": "Anthropic",
+"about": "The AI company that worries about AI",
+"language": "Spanish + English",
+"color": "#5a3324",
+"added": "2026-12-20"
+},
+{
+"id": "spacex",
+"title": "SpaceX",
+"about": "From three failed rockets to the largest IPO in history",
+"language": "Spanish + English",
+"color": "#1b1f3a",
+"added": "2026-12-20"
+},
+{
 "id": "history-of-finland",
 "title": "The history of Finland",
 "about": "From the ice age to NATO",
