@@ -1,5 +1,29 @@
 [
 {
+"id": "genes-environment-chance",
+"title": "Genes, part three: genes, environment and chance",
+"about": "Twins, bees, a cloned cat and what makes you you",
+"language": "Spanish + English",
+"color": "#2b3a67",
+"added": "2026-12-22"
+},
+{
+"id": "parents-and-siblings",
+"title": "Genes, part two: why you are not your parents or your siblings",
+"about": "The great shuffle that makes every child new",
+"language": "Spanish + English",
+"color": "#6b1f3f",
+"added": "2026-12-22"
+},
+{
+"id": "genes-build-you",
+"title": "Genes, part one: how genes build you",
+"about": "How one single cell becomes a whole person",
+"language": "Spanish + English",
+"color": "#1d4d2b",
+"added": "2026-12-22"
+},
+{
 "id": "stopping-aging",
 "title": "Stopping aging and upgrading humans",
 "about": "Rejuvenating cells, gene upgrades and smarter brains: what is real and what is a dream",
