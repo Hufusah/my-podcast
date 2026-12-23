@@ -1,5 +1,29 @@
 [
 {
+"id": "electronics-troubleshooting",
+"title": "Electronics, part three: how to find the fault",
+"about": "Multimeters, detective work and staying safe",
+"language": "Spanish + English",
+"color": "#1f4a3a",
+"added": "2026-12-23"
+},
+{
+"id": "electronics-devices",
+"title": "Electronics, part two: what the components do in real devices",
+"about": "From the phone charger to the loudspeaker",
+"language": "Spanish + English",
+"color": "#123f5c",
+"added": "2026-12-23"
+},
+{
+"id": "electronics-components",
+"title": "Electronics, part one: how the components work",
+"about": "Resistors, capacitors, coils, diodes and the transistor",
+"language": "Spanish + English",
+"color": "#5a2a12",
+"added": "2026-12-23"
+},
+{
 "id": "genes-environment-chance",
 "title": "Genes, part three: genes, environment and chance",
 "about": "Twins, bees, a cloned cat and what makes you you",
