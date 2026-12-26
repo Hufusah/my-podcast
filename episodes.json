@@ -1,5 +1,21 @@
 [
 {
+"id": "electricity-what-pushes-electrons",
+"title": "Electricity with Veritasium, part two: what really pushes the electrons",
+"about": "Surface charges, a shepherd and an experiment at Caltech",
+"language": "Spanish + English",
+"color": "#5b1e4a",
+"added": "2026-12-26"
+},
+{
+"id": "electricity-energy-flow",
+"title": "Electricity with Veritasium, part one: the energy is not in the wire",
+"about": "A bulb, two giant wires and fields that carry the energy",
+"language": "Spanish + English",
+"color": "#14305e",
+"added": "2026-12-26"
+},
+{
 "id": "electronics-troubleshooting",
 "title": "Electronics, part three: how to find the fault",
 "about": "Multimeters, detective work and staying safe",
