@@ -1,5 +1,45 @@
 [
 {
+"id": "violin",
+"title": "The violin: the wooden box that sings",
+"about": "From the horsehair bow to Stradivari, and a blind test in the dark",
+"language": "Spanish + English",
+"color": "#6b2412",
+"added": "2026-12-28"
+},
+{
+"id": "bridges",
+"title": "How bridges stand up",
+"about": "Arches, cables, wind and the bridges that fell",
+"language": "Spanish + English",
+"color": "#1c6074",
+"added": "2026-12-28"
+},
+{
+"id": "space-stations",
+"title": "Living on a space station",
+"about": "From Salyut to Tiangong, and what weightlessness does to you",
+"language": "Spanish + English",
+"color": "#1a1f4d",
+"added": "2026-12-28"
+},
+{
+"id": "tea",
+"title": "Tea: the leaf that moved empires",
+"about": "Monks, smugglers, wars and the science in your cup",
+"language": "Spanish + English",
+"color": "#2f5a35",
+"added": "2026-12-28"
+},
+{
+"id": "languages",
+"title": "How languages are born and die",
+"about": "Last speakers, new sign languages and one that came back",
+"language": "Spanish + English",
+"color": "#7a2350",
+"added": "2026-12-28"
+},
+{
 "id": "electricity-what-pushes-electrons",
 "title": "Electricity with Veritasium, part two: what really pushes the electrons",
 "about": "Surface charges, a shepherd and an experiment at Caltech",
